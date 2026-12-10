@@ -17,11 +17,11 @@
             <div class="container">
                 <a  class="navbar-brand" href="index.html">Million Reasons</a>
                 <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#mainmenu" aria-controls="mainmenu" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar toggler-icon" aria-hidden="true"></span>
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
-                <dialog class="drawer drawer-end" tabindex="-1" id="mainmenu" aria-labelledby="menuheadinhg">
-                    <div class="drawe-header">
-                        <p class="drawer-title" id="meanuheading">Menu</p>
+                <dialog class="drawer drawer-end" tabindex="-1" id="mainmenu" aria-labelledby="menuheading">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menuheading">Menu</p>
                         <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
                     </div>
                     <div class="drawer-body"> 
@@ -34,7 +34,7 @@
                 </dialog>
                 <div class="nav-tools d-flex align-items-center gap-2">
                     <button type="button" id="themeBtn" class="btn-subtle theme-secondary btn-sm" aria-pressed="false">Dark Mode</button>
-                    <span class="saved-badge" role="status">Saved:<span id="savedCount">0</span></span>
+                    <span class="saved-badge" role="status">Saved: <span id="savedCount">0</span></span>
                 </div>
             </div>
         </nav>
@@ -52,18 +52,23 @@
                         <img src="images/2.jpg" class="d-block w-100 object-fit-cover" alt="Red roses wrapped in black paper">
                     </div>
 
-                    <div>
+                    <div class="carousel-item">
                         <img src="images/3.jpg" class="d-block w-100 object-fit-cover" alt="Purple flowers in white wrapping">
                     </div>
 
-                    <div>
+                    <div class="carousel-item">
                         <img src="images/1.jpg" class="d-block w-100 object-fit-cover" alt="Large round pink hydrangeas and roses in bucket">
                     </div>
                 </div>
 
                 <div class="carousel-overlay-controls">
                     <div>
-                        <button class="btn-icon btn-sm stn-subtle theme-secondary" type="button" data-bs-target="#flowercarousel" data-bs-slide="next">
+                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#flowercarousel" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous slide</span>
+                        </button>
+
+                        <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#flowercarousel" data-bs-slide="next">
                             <span class="carousel-icon-next" aria-hidden="true"></span>
                             <span class="visually-hidden">Next Slide</span>
                         </button>
@@ -80,9 +85,8 @@
     </main>
     
     <footer class="site-footer container">
-        <div><strong>Million Reasons</strong>
-            <p>&copy;2026 Million Reasons Floral Studio</p>
-        </div>
+        <strong>Million Reasons</strong>
+            <p>&copy; 2026 Million Reasons Floral Studio</p>
     </footer>
 </body>
 </html>
