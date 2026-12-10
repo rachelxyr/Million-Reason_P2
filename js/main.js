@@ -52,3 +52,55 @@ flowerList.addEventListener("click", event => {
     savedCount.textContent = savedIds.length;
 });
 }
+
+//shows selected flower
+
+function showDetail() {
+    let selected = items[5];
+    for (const item of items) {
+        if (window.location.hash === "#" + item.id) {
+            selected = item;
+        }
+    }
+    detailTitle.textContent = selected.id === 6 ? "Event Florals": selected.title;
+    const detailImage = document.querySelector("#detailImage");
+    detailImage.setAttribute("src", selected.image);
+    detailImage.setAttribute("alt", selected.alt);
+    document.querySelector("#detailOverview").textContent = "Designed for" + selected.occasion + ".";
+    document.querySelector("#detailApproach").textContent = selected.approach;
+    document.querySelector("#detailOutcome").textContent =  "The finished arrangement brings together " + selected.palette + " tones for a thoughtful floral design.";
+    document.querySelector("#detailCatefory").textContent = selected.category;
+    document.querySelector("#detailPalette").textContent = selected.palette;
+    document.querySelector("#detailOccasion").textContent = selected.occasion;
+}
+if (detailTitle) {
+    showDetail();
+    window.addEventListener("hashchange", showDetail);
+    const moreBtn = document.querySelector("moreBtn");
+    const moreText = document.querySelector("#moreText");
+
+    //hows more of hides
+    moreBtn.addEventListener("click", () => {
+        const isHidden = moreText.classList.toggle ("d-none");
+        moreBtn.textContent = isHidden ? "Read more" : "Show less";
+        moreBtn.setAttribute("aria-expanded", !isHidden);
+
+    })
+}
+
+const message = document.querySelector("#message")
+if (message) {
+    const charCount = document.querySelector("#charCount");
+    const form = document.querySelector("#contactForm");
+
+    //updates character count
+    message.addEventListener("input", () => {
+        charCount.textContent = message.ariaValueMax.length + " / 500 characters";
+
+    });
+
+    form.addEventListener("submit", event =>{
+        event.preventDefault();
+        document.querySelector("#formStatus").textContent = "Thank you for your inquiry!"
+    });
+}
