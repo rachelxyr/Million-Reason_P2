@@ -1,0 +1,87 @@
+:root {
+    --bg-color:#FAF9F6;
+    --text-color:#222222;
+    --accent-color: #52644F;
+    --secondary-bg: #E9EDE5;
+    --card-bg:#FFFFFF;
+    --border-color: #C7CDC3;
+    --spacing: 1rem;
+    --radius: 0.75rem
+}
+
+[data-bs-theme="dark"]{
+    --bg-color:#181818;
+    --text-color: #F5F5F5;
+    --accent-color: #B9CEB4;
+    --secondary-bg: #303030;
+    --card-bg:#242424;
+    --border-color: #707070;
+}
+
+:root, [data-bs-theme="dark"] {
+    --bs-primary-bg: var(--text-color);
+    --bs-primary-fg: var(--text-color);
+    --bs-primary-border: var(--text-color);
+    --bs-primary-contrast: var(--bg-color);
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: Georgia, serif;
+}
+
+.section-label {
+    color: var(--accent-color);
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.site-header{
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-link.active{
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.detail-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing);
+}
+
+.detail-grid div {
+    background: var(--card-bg);
+    padding: var(--spacing);
+    border-radius: var(--radius);
+    overflow-wrap: anywhere;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--spacing);
+    padding: var(--spacing);
+ 
+}
+
+.save-btn.is-saved{
+    background: var(--text-color);
+    color: var(--bg-color);
+}
+
+:focus-visible{
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.flower-image {
+    aspect-ratio: 3 / 4;
+}
